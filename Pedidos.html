@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<title>Canastrão Queijos | Pedidos</title>
+<meta charset="utf-8">
+<link rel="stylesheet" type="text/css" href="canastraoqueijos.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+<script src="funcoes.js"></script>
+</head>
+<body>
+<header>
+<address class="ender">
+	Av. Gorgonzola, 235<br/>
+	Tel: (21) 91234-5678<br/>
+	<a href="mailto:contato@canastrao.com.br">contato@canastrao.com.br</a></address>
+<img class="imgLogo" src="CanastraoLogoTopo.png"/><br>
+</header>
+<nav>
+<ul>
+	<li><a href="CanastraoQueijos.html">Apresentação</a></li>
+	<li><a href="Queijos.html">Queijos</a></li>
+	<li><a href="Harmonizacao.html">Harmonização</a></li>
+	<li><a href="Pedidos.html">Pedidos</a></li>
+</ul>
+</nav>
+<section>
+<form method="POST">
+	<fieldset class="divCompras">
+		<h3>Compras</h3>
+		<div>
+		<fieldset>
+		<legend> Identificação&nbsp;</legend>
+		<div class="divLinha">
+			<label class="colPri">Nome: </label>
+			<input class="inpGrande" type="text" name="TxtNomeCompleto" />
+		</div>
+
+		<div class="divLinha">
+			<label class="colPri">E-mail:</label>
+			<input class="inpGrande" type="text" name="TxtEmail" required />
+		</div>
+
+		<div class="divLinha">
+			<fieldset class="fsDir">
+			<legend>Genero:</legend>
+			<label><input type="radio" name="TglSexo" value="M" checked />Mas</label>
+			<label><input type="radio" name="TglSexo" value="F" />Fem</label>
+			<label><input type="radio" name="TglSexo" value="O" />Outro</label>
+			</fieldset>
+		</div>
+
+		<div class="divLinha">
+			<label class="colPri">Endereço: </label>
+			<textarea class="inpEnder" name="TxtEnder" rows="2" ></textarea>
+		</div>
+		
+		<div class="elemEsq">
+			<label class="colPri">Telefone:</label>
+			<input class="inpTelef" type="tel" name="TxtTelefone" required /><br/><br/>
+			<label class="colPri">Celular:</label>
+			<input class="inpTelef" type="tel" name="TxtCelular" />
+		</div>
+
+		<div class="divLinha">
+			<fieldset class="fsDir">
+			<legend>Nascimento:</legend>
+			<input type="number" name="TxtDiaNasc" min="1" max="31" class="numDD" /> /
+			<input type="number" name="TxtMesNasc" min="1" max="12" class="numDD" /> /
+			<input type="number" name="TxtAnoNasc" min="1920" max="2015" class="numQD" />
+			</fieldset>
+		</div>		
+	</fieldset>
+	<br/>
+
+<fieldset>
+	<legend> Seleção de Produtos e Pagamento&nbsp;</legend>
+		<div class="colLabSelProd">
+			<select name="selProduto" id="selProduto" class="linhaProdSel">
+				<option>----------</option>
+				<optgroup label="Nacional">
+					<option> Canastra (500g)</option>
+					<option> Queijo Minas (400g)</option>
+					<option> Queijo  Coalho (500g)</option>
+				</optgroup>
+				<optgroup label="Internacional">
+					<option> Gorgonzola (200g)</option>
+					<option> Queijo Brie (200g)</option>
+				</optgroup>
+			</select>
+			<input class="btnIncluir" type="button" value="Incluir" onClick="IncluiLista( this.form.selProduto );"/>
+		</div>
+	<textarea class="listaCompras" name="listaPedidos" readonly></textarea>
+
+	<fieldset class="fsEsq">
+		<legend> Cartão&nbsp;</legend>
+			<label class="colLabCrd" >Bandeira:
+				<input type="radio" name="RadBand" checked />Visa
+				<input type="radio" name="RadBand" />Master
+				<input type="radio" name="RadBand" />Elo
+			</label>
+		<br/>
+			<label class="colLabCrd" for="mesVal">Validade:
+				<input type="number" name="TxtMesVal" id="mesVal" min="1" max="12" class="numDD" value="5" /> /
+				<input type="number" name="TxtAnoVal" value="2025" min="2023" max="2040" class="numQD" /></label><br/>
+			<label class="colLabCrd" for="numCar">Número:
+				<input type="text" name="TxtNumCard" class="inpNCC" id="numCar"/></label><br/>
+	</fieldset>
+
+	<label class="colLabCrd" for="TxtCPF"><br/>CPF:
+	<input type="text" id="TxtCPF" name="TxtCPF" maxlength="11" onchange="verificaCPF(this.value)" class="inpCPF" /></label>
+	<label class="fsDir" for="TxtTotal"><br/>Valor R$
+	<input type="text" name="TxtTotal" readonly  value="0.00" id="TxtTotal" class="inpMedio" /></label>
+</fieldset>
+
+<div class="botoes">
+	<input type="submit" value="Comprar" />
+	<input type="reset" value="Limpar" />
+</div>
+</form>
+</section>
+</body>
+</html>

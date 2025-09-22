@@ -1,0 +1,308 @@
+/*
+* Estilo Seções
+*/
+
+header {
+	display: block;
+	margin-bottom: 1px;
+}
+
+nav {
+	display: block;
+	width: 20%;
+	float: left;
+}
+
+section {
+	display: block;
+	width: 70%;
+	float: right;
+}
+
+/*
+* Estilo Geral
+*/
+
+body {
+	color: #3366BB;
+	font-size: 16px;
+	background-color: #EEDDAA;
+	font-family: stoke, Lucida Bright, liberation;
+}
+
+a:link { color:#2255AA; text-decoration:none; }
+a:visited { color:#2255CC; text-decoration:none; }
+
+ol { line-height: 200%; }
+ul { line-height: 200%; }
+
+/*
+* Estilo Nav
+*/
+
+nav ul {
+	color: #3366BB;
+	margin-top: 40px;
+	line-height: 230%;
+	list-style-type: disc;
+}
+
+/*
+* Estilo Header
+*/
+
+.ender {
+	float: right;
+	text-align: right;
+	font-size: 14px;
+	line-height: 140%;
+	font-family: karla, verdana, ubuntu;
+}
+
+img.imgLogo {
+	padding-bottom: 15px;
+	border-bottom: 4px solid #3366BB;
+	margin-bottom: 6px;
+}
+
+
+/*
+* Estilo Seção Apresentação
+*/
+
+div.apres {
+	text-align: center;
+	font-size: 16px;
+}
+
+/***************************************
+* Estilo Seção Harmonização
+*/
+
+.titulo {
+	text-align: center;
+}
+
+h4 {
+	font-size: 14px;
+	text-decoration: underline;
+}
+
+.listaQueijo {
+	width: 440px;
+	color: #3366BB;
+	background-color: #FFFFBB;
+	padding: 10px 10px 10px 10px;
+	border: 2px solid #3366BB;
+	margin: 0px auto 10px auto;
+}
+
+.listaQueijo ul {
+	color: #3366BB;
+	font-size: 14px;
+	list-style-type: disc;
+}
+
+/***************************************
+* Estilo modificação Harmonização
+*/
+
+  
+  .janQueijos {
+	font-size: 14px;
+	color: #3366BB;
+	text-align: center;
+	padding: 10px;
+	border: 2px solid #3366BB;
+	background-color: #FFFFBB;
+	margin: 0px auto 10px auto;
+  }
+  
+  .janDesc {
+	text-align: left;
+  }
+
+/***************************************
+* Estilo modificação Queijos
+*/
+
+.menuTab {
+	height: 45px;
+}
+
+  #descQueijo {
+	background-color: #FFFFBB;
+	text-align: center;
+	vertical-align: center;
+	padding: 10px;
+	color: #3366BB;
+  }
+  
+  #NomeDes {
+	text-align: center;
+	font-weight: bold;
+	font-size: 20px;
+	margin-bottom: 5px;
+  }
+  
+  #ImgDes img {
+	margin: 5px 0;
+  }
+  
+  #PesPrcDes {
+	text-align: center;
+	font-size: 14px;
+	margin-top: 10px;
+  	padding-left: 20px;
+  }
+  
+  #PesPrcDes .preco {
+	color: red;
+	font-weight: bold;
+  }
+  
+
+/***************************************
+* Estilo Seção Queijos
+*/
+
+.tabQueijo {
+	border-collapse: collapse;
+	margin-top: 6px;
+	font-size: 15px;
+	background-color: #FFFFBB;
+	color: #114499;
+	text-align: center;
+	font-family: karla, verdana, ubuntu;
+}
+
+.tabQueijo th {
+	border: 2px solid #000000;
+	padding: 6px 12px 6px 12px;
+}
+
+.tabQueijo td {
+	border: 2px solid #000000;
+	padding: 6px 12px 6px 12px;
+}
+
+.tabQueijo .linTH {
+	color: #EEEE00;
+	background-color: #887733;
+	vertical-align: middle;
+	text-align: center;
+}
+
+.tabQueijo .colTH {
+	color: #222222;
+	background-color: #CCBB88;
+	text-align: left;
+}
+
+.tabQueijo .preco {
+	color: #CC0000;
+}
+
+.tabQueijo .imgQueijo {
+	background-color: #887733;
+}
+
+.imgQueijo img {
+	width: 60px;
+	height: 44px;
+}
+
+
+/***************************************
+* Estilo  Seção Pedidos
+*/
+
+.divCompras {
+	width: 550px;
+	color: #2255AA;
+	background-color: #FFFFBB;
+	padding: 6px 6px 15px 6px;
+	font-size: 12px;
+	margin: 20px auto 20px auto;
+	border: 2px solid #000000
+}
+
+/*** Fieldsets***/
+
+.fsEsq {
+	float: left;
+	display: inline;
+	margin: 0px;
+}
+
+.fsDir {
+	float: right;
+	display: inline;
+	margin: 0px;
+}
+
+
+.colPri {
+	float: left;
+	width: 90px;
+	display: block;
+}
+
+.colLabSelProd {
+	float: left;
+	width: 230px;
+	height: 40px;
+}
+
+.linhaProdSel {
+	display: block;
+	float: left;
+}
+
+.divLinha{
+	width: 500px;
+	margin-bottom: 6px;
+}
+
+.inpGrande {width: 380px;}
+.inpMedio {width: 80px;}
+.inpCPF {width: 120px;}
+.inpNCC { width: 130px; }
+.inpTelef { width: 90px; }
+.inpEnder { width: 180px; height: 50px; }
+.numDD { width:30px; }
+.numQD { width:50px; }
+
+.listaCompras {
+	width: 210px;
+	height: 160px;
+	float: right;
+	margin-top: 2px;
+	margin-left: 10px;
+}
+
+.colLabCrd {
+	width: 260px;
+	height: 40px;
+	float: left;
+}
+
+.elemDir {
+	display: block;
+	float: right;
+}
+
+.elemEsq {
+	display: block;
+	float: left;
+}
+
+.botoes {
+	text-align: right;
+	margin: 20px 10px 0px 10px;
+}
+
+.btnIncluir {
+	margin-left: 170px;
+	display: block;
+}

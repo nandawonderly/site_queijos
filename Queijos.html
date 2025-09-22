@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<title>Canastrão Queijos | Queijos</title>
+<meta charset="utf-8">
+<link rel="stylesheet" type="text/css" href="canastraoqueijos.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+<script src="funcoes.js"></script>
+</head>
+<body>
+<header>
+<address class="ender">
+	Av. Gorgonzola, 235<br/>
+	Tel: (21) 91234-5678<br/>
+	<a href="mailto:contato@canastrao.com.br">contato@canastrao.com.br</a></address>
+<img class="imgLogo" src="CanastraoLogoTopo.png"/><br>
+</header>
+<nav>
+<ul>
+	<li><a href="CanastraoQueijos.html">Apresentação</a></li>
+	<li><a href="Queijos.html">Queijos</a></li>
+	<li><a href="Harmonizacao.html">Harmonização</a></li>
+	<li><a href="Pedidos.html">Pedidos</a></li>
+</ul>
+</nav>
+<section>
+	<br>
+	<table class="tabQueijo">
+	<tr><th class="linTH" colspan="6">Queijos</th></tr>
+		<tr><th class="linTH">Procedência</th>
+		<th class="linTH">Tipo</th>
+		<th class="linTH">Descrição</th>
+		</tr>
+
+		<tr><th rowspan="3" class="colTH">Nacional</th>
+		<td class="menuTab"><a href="#" onclick="mostraQueijoDesc(0)">Canastra</a></td>
+		<td rowspan="5" id="descQueijo">
+			<div id="NomeDes"></div>
+			<div id="ImgDes"><img src="vazio_150.png" width="150"></div>
+			<div id="PesPrcDes"></div>
+		  </td>
+		</tr>
+
+		<tr>
+			<td class="menuTab"><a href="#" onclick="mostraQueijoDesc(1)">Minas</a></td>
+		</tr>
+
+		<tr>
+			<td class="menuTab"><a href="#" onclick="mostraQueijoDesc(2)">Coalho</a></td>
+		</tr>
+
+		<tr><th rowspan="2" class="colTH">Internacional</th>
+			<td class="menuTab"><a href="#" onclick="mostraQueijoDesc(3)">Gorgonzola</a></td>
+		</tr>
+		<tr>
+		  <td class="menuTab"><a href="#" onclick="mostraQueijoDesc(4)">Brie</a></td>
+		</tr>
+</section>
+</body>
+</html>
